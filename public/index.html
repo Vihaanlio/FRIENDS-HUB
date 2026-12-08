@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IMMORTAL | Friends Community</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="authView" class="auth-wrap">
+ <div class="auth-card"><div class="brand-mark">I</div><p class="eyebrow">PRIVATE FRIENDS COMMUNITY</p><h1>IMMORTAL</h1><p class="muted">Together. Always.</p>
+  <div class="tabs"><button class="tab active" data-auth="login">Member sign in</button></div>
+  <form id="loginForm"><label>Email</label><input name="email" type="email" required placeholder="you@example.com"><label>Password</label><input name="password" type="password" required placeholder="Your password"><button class="primary full">Sign in</button></form>
+  <form id="registerForm" class="hidden"><label>Full name</label><input name="name" required><label>Email</label><input name="email" type="email" required><label>Phone number</label><input name="phone" placeholder="2547XXXXXXXX"><label>Password (10+ characters)</label><input name="password" type="password" minlength="10" required><button class="primary full">Create account</button></form>
+  <p id="authError" class="error"></p><small class="muted">Ask the group administrator if you need help accessing your account.</small>
+ </div>
+</div>
+<div id="appView" class="app hidden">
+ <aside class="sidebar"><div class="side-brand"><div class="brand-mark small">I</div><div><b>IMMORTAL</b><small>FRIENDS COMMUNITY</small></div></div>
+  <nav id="nav">
+   <button class="nav-item active" data-page="dashboard">◫ <span>Dashboard</span></button>
+   <button class="nav-item" data-page="chat">◉ <span>Group chat</span></button>
+   <button class="nav-item" data-page="funds">▣ <span>Funds & payments</span></button>
+   <button class="nav-item" data-page="events">▦ <span>Events & adventures</span></button>
+   <button class="nav-item" data-page="suggestions">✧ <span>Upcoming issues</span></button>
+   <button class="nav-item" data-page="members">♙ <span>Members</span></button>
+   <button class="nav-item" data-page="notifications">♢ <span>Notifications</span></button>
+   <button class="nav-item admin-only hidden" data-page="admin">⚙ <span>Admin control</span></button>
+  </nav><div class="side-bottom"><div id="profile"></div><button id="logoutBtn" class="logout">↪ Sign out</button></div>
+ </aside>
+ <main class="main"><header class="topbar"><div><p class="eyebrow" id="todayLabel">YOUR COMMUNITY</p><h2 id="pageTitle">Dashboard</h2></div><div class="top-actions"><span class="live-dot"></span><span class="muted">Community space</span><button class="avatar" id="userAvatar">I</button></div></header>
+  <div id="pageContent" class="content"></div>
+ </main>
+</div>
+<div id="toast" class="toast"></div>
+<script src="/socket.io/socket.io.js"></script><script src="/app.js"></script>
+</body></html>
